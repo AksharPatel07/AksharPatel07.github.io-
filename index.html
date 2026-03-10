@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Akshar Patel — Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&family=DM+Mono:wght@400&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <div class="nav-logo">AP</div>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="nav-toggle" id="navToggle">☰</button>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-bg-pattern" aria-hidden="true">
+      <div class="taal-grid"></div>
+    </div>
+    <div class="hero-layout">
+      <div class="hero-content">
+        <p class="hero-eyebrow">Finance · Music · Culture</p>
+        <h1 class="hero-name">Akshar<br><em>Patel</em></h1>
+        <p class="hero-tagline">Rutgers University freshman, published researcher,<br>and tabla player of 14 years.</p>
+        <a href="#about" class="btn-primary">Explore My Work</a>
+      </div>
+      <div class="hero-photo-wrap">
+        <div class="hero-photo-frame">
+          <img
+            src="akshar-tabla.jpg"
+            alt="Akshar Patel playing tabla"
+            class="hero-photo"
+            loading="eager"
+            decoding="async"
+          />
+          <div class="photo-accent-line"></div>
+          <div class="photo-caption">In performance · Tabla</div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="container about-grid">
+      <div class="about-label-col">
+        <span class="section-label">01 — About</span>
+      </div>
+      <div class="about-main">
+        <h2 class="section-heading">A mind shaped by<br><em>rhythm & numbers</em></h2>
+        <div class="about-body">
+          <p>
+            I'm Akshar — a Finance student at <strong>Rutgers University, Newark</strong> (GPA 3.68, Dean's List) with an unusual double life: by day I study markets and money; by night I speak the language of <em>taal</em>.
+          </p>
+          <p>
+            I've played the <strong>tabla</strong> for 14 years, an instrument whose complexity rivals any financial model. I'm also learning the <strong>harmonium</strong>, exploring Hindustani classical music from a new angle. Beyond music, you'll find me dancing, experimenting in the kitchen with Indian and fusion recipes, or reading about behavioral finance.
+          </p>
+          <p>
+            My research on gene development is published on <strong>NCBI</strong> — a reminder that curiosity doesn't stay in one lane. I'm fluent in <strong>Gujarati</strong> (native) and <strong>Hindi</strong> (professional working).
+          </p>
+        </div>
+        <div class="about-stats">
+          <div class="stat">
+            <span class="stat-num">14</span>
+            <span class="stat-desc">Years of tabla</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num">3.68</span>
+            <span class="stat-desc">GPA · Dean's List</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num">1</span>
+            <span class="stat-desc">NCBI Publication</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <div class="container">
+      <div class="section-header-row">
+        <span class="section-label">02 — Projects &amp; Work</span>
+        <h2 class="section-heading">Things I've <em>built &amp; explored</em></h2>
+      </div>
+      <div class="projects-grid">
+
+        <article class="project-card card-featured">
+          <div class="project-tag">Research · Biology</div>
+          <h3>Gene Development Research</h3>
+          <p>Co-authored a study on gene development mechanisms published on the <strong>National Center for Biotechnology Information (NCBI)</strong> — demonstrating that scientific curiosity transcends disciplinary boundaries.</p>
+          <div class="project-meta">
+            <span>Published · NCBI</span>
+            <span>2024</span>
+          </div>
+          <a href="#" class="project-link">View Publication →</a>
+        </article>
+
+        <article class="project-card">
+          <div class="project-tag">Finance · Analysis</div>
+          <h3>S&P 500 Sector Rotation Study</h3>
+          <p>Personal deep-dive into sector rotation strategies across economic cycles, using publicly available data to model entry/exit signals for equity sectors.</p>
+          <div class="project-meta">
+            <span>Excel · Python</span>
+            <span>2025</span>
+          </div>
+          <a href="#" class="project-link">View Project →</a>
+        </article>
+
+        <article class="project-card">
+          <div class="project-tag">Music · Culture</div>
+          <h3>Tabla Composition Archive</h3>
+          <p>A personal archive of original <em>tihais</em> and <em>kaidas</em> composed over 14 years of training, notated in both Devanagari bol notation and Western tablature.</p>
+          <div class="project-meta">
+            <span>Hindustani Classical</span>
+            <span>Ongoing</span>
+          </div>
+          <a href="#" class="project-link">Explore Archive →</a>
+        </article>
+
+        <article class="project-card">
+          <div class="project-tag">Finance · Tech</div>
+          <h3>Personal Budget Dashboard</h3>
+          <p>Built a lightweight Google Sheets dashboard to track monthly expenses, savings rate, and investment allocations — putting first-year Finance coursework into practice.</p>
+          <div class="project-meta">
+            <span>Google Sheets · Apps Script</span>
+            <span>2025</span>
+          </div>
+          <a href="#" class="project-link">View Dashboard →</a>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <div class="container skills-grid">
+      <div class="skills-label-col">
+        <span class="section-label">03 — Skills</span>
+      </div>
+      <div class="skills-main">
+        <h2 class="section-heading">What I bring<br>to the <em>table(a)</em></h2>
+        <div class="skills-categories">
+
+          <div class="skill-group">
+            <h4>Finance &amp; Academics</h4>
+            <ul>
+              <li>Financial Statement Analysis</li>
+              <li>Microsoft Excel &amp; Google Sheets</li>
+              <li>Economic Research &amp; Writing</li>
+              <li>Data Interpretation</li>
+              <li>Python (beginner)</li>
+            </ul>
+          </div>
+
+          <div class="skill-group">
+            <h4>Music</h4>
+            <ul>
+              <li>Tabla — Advanced (14 years)</li>
+              <li>Harmonium — Learning</li>
+              <li>Hindustani Classical Theory</li>
+              <li>Rhythm &amp; Taal Composition</li>
+            </ul>
+          </div>
+
+          <div class="skill-group">
+            <h4>Languages</h4>
+            <ul>
+              <li>English — Fluent</li>
+              <li>Gujarati — Native</li>
+              <li>Hindi — Professional Working</li>
+            </ul>
+          </div>
+
+          <div class="skill-group">
+            <h4>Life Skills</h4>
+            <ul>
+              <li>Classical &amp; Fusion Cooking</li>
+              <li>Dance (Bharatnatyam-influenced)</li>
+              <li>Public Speaking</li>
+              <li>Cross-cultural Communication</li>
+            </ul>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="container contact-inner">
+      <span class="section-label">04 — Contact</span>
+      <h2 class="section-heading contact-heading">Let's <em>connect</em></h2>
+      <p class="contact-sub">Whether it's finance, music, research, or just a good conversation — my inbox is open.</p>
+
+      <div class="contact-options">
+        <a href="mailto:akshargpatel2007@gmail.com" class="contact-card">
+          <span class="contact-icon">✉</span>
+          <span class="contact-label">Email</span>
+          <span class="contact-value">akshargpatel2007@gmail.com</span>
+        </a>
+        <a href="tel:7324390742" class="contact-card">
+          <span class="contact-icon">✆</span>
+          <span class="contact-label">Phone</span>
+          <span class="contact-value">(732) 439-0742</span>
+        </a>
+        <a href="#" class="contact-card">
+          <span class="contact-icon">in</span>
+          <span class="contact-label">LinkedIn</span>
+          <span class="contact-value">Connect with me</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container footer-inner">
+      <span class="footer-logo">Akshar Patel</span>
+      <span class="footer-copy">© 2025 · Piscataway, NJ</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
